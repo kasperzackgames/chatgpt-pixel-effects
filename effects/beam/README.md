@@ -4,7 +4,7 @@
 
 A pixel art energy beam from one ChatGPT (Images 2.6) prompt, cleaned into a sprite sheet with [`scripts/clean_gif.py`](../../scripts/clean_gif.py). The [main README](../../README.md) explains every step; this page has what is specific to the beam.
 
-Video: How to Make a Pixel Art Beam Clash with ChatGPT (Step by Step) (coming soon)
+Video: [How to Make a Pixel Art Beam Clash with ChatGPT (Step by Step)](https://www.youtube.com/watch?v=pAhpLsdteiY)
 
 ## Files
 

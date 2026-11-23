@@ -278,8 +278,8 @@ Five effects, one ChatGPT prompt each. Every folder has the prompt, the GIF as C
 ## Other videos
 
 - [How to Make Pixel Art Lightning with ChatGPT (Step by Step)](https://www.youtube.com/watch?v=K9S4ZqSJJH0)
-- How to Make Pixel Art Fire with ChatGPT (Step by Step) (coming soon)
-- How to Make a Pixel Art Beam Clash with ChatGPT (Step by Step) (coming soon)
+- [How to Make Pixel Art Fire with ChatGPT (Step by Step)](https://www.youtube.com/watch?v=XnCsupC3Hks)
+- [How to Make a Pixel Art Beam Clash with ChatGPT (Step by Step)](https://www.youtube.com/watch?v=pAhpLsdteiY)
 
 ## What's in this repository
 
